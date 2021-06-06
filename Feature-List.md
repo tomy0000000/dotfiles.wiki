@@ -4,7 +4,6 @@
 | core             |           | -                |
 | macos            |           | -                |
 | ubuntu           |           | -                |
-| xcode-cli        | ✅         | ✅                |
 | brew             |           | ✅                |
 | macos-core       |           | ✅                |
 | macos-stow       |           | ✅                |
