@@ -1,23 +1,26 @@
-|                  | Unit Test | Check before run |
-| ---------------- | --------- | ---------------- |
-| all              |           | -                |
-| core             |           | -                |
-| macos            |           | -                |
-| ubuntu           |           | -                |
-| brew             |           | ✅                |
-| macos-core       |           | ✅                |
-| macos-stow       |           | ✅                |
-| touch-id-sudo    | ❌         | ❌                |
-| ubuntu-core      |           |                  |
-| ubuntu-essential |           |                  |
-| locale-zhtw      |           |                  |
-| tz-taipei        |           |                  |
-| ssh              |           |                  |
-| ubuntu-stow      |           |                  |
-| ubuntu-zsh       |           |                  |
-| dropbox          |           |                  |
-| stow             |           |                  |
-| alias            |           |                  |
-| configs          |           |                  |
-| jupyter          |           |                  |
+|                  | unix | macos | ubuntu  |
+| ---------------- | ---- | ----- | ------- |
+| core             | ✅    | ✨     | ✅       |
+| handful          | ✅    | ✅     | ❌       |
+| nano             | ✅    | ❌     | ✅       |
+| stow             | ✅    | ✨     | ✅       |
+| alias            | ✅    | -     | -       |
+| configs          | ✅    | -     | -       |
+| git              | ✅*   | ✨     | ✅       |
+| jupyter          | ✅    | -     | -       |
+| brew             | -    | ✨     | -       |
+| mas              | -    | ✨     | -       |
+| touch-id-sudo    | -    | ✅     | -       |
+| service-workflow | -    | ✅     | -       |
+| essential        | -    | -     | ✅       |
+| locale-zhtw      | -    | -     | ✅       |
+| tz-taipei        | -    | -     | ✅       |
+| dropbox          | -    | -     | (linux) |
+| ssh              | ✅*   | ❌     | ✅       |
+| zsh              | ✅*   | ❌     | ✅       |
 
+- ✨ = Available and re-install compatible
+- ✅ = Available
+- ❌ = TODO
+- \- = Not Available
+- \* = with additional unix setup script
